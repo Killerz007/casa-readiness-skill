@@ -2,13 +2,14 @@
   "source_repository": "appdefensealliance/ASA-WG",
   "source_repository_url": "https://github.com/appdefensealliance/ASA-WG",
   "tracking_policy": "latest published GitHub release; compare CASA component files by content hash; human review required before baseline acceptance",
-  "last_checked_utc": "2026-10-01T03:31:11.353383+00:00",
+  "last_checked_utc": "2026-11-01T10:29:17.288937+00:00",
   "latest_repository_release": "v2.2.0",
   "latest_repository_release_published_at": "2026-06-15T17:26:13Z",
   "latest_repository_release_url": "https://github.com/appdefensealliance/ASA-WG/releases/tag/v2.2.0",
   "casa_component_version": "2.1.1",
   "casa_component_date": "2026-06-03",
   "control_count": 48,
+  "release_commit_sha": "develop",
   "files": {
     "CASA/CASA Specification.md": {
       "git_blob_sha": "312c8b16c35a355164ca1c880ebbc9fa669caa09",
